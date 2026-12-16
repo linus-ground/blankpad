@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Blankpad update feed (Sparkle). Maintained by the release script; do not edit by hand. -->
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Blankpad</title>
+    <link>https://linus-ground.github.io/blankpad/appcast.xml</link>
+    <language>en</language>
+    <!-- New releases are inserted directly below this line. -->
+    <item>
+      <title>Blankpad 1.0.0</title>
+      <pubDate>Wed, 16 Dec 2026 14:57:37 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><ul><li>First release of Blankpad, a simple plain text editor.</li><li>Tabs, line numbers, and a status bar with line and column, encoding, and line endings.</li><li>Keeps your open tabs and unsaved text when you quit.</li><li>Opens and saves UTF-8, UTF-16, and EUC-KR files, and keeps the original encoding and line endings.</li><li>Markdown coloring and preview.</li><li>Compares two open tabs side by side.</li><li>Pastes tables as tab-separated text, CSV, or a Markdown table.</li><li>English and Korean.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v1.0.0/Blankpad-1.0.0.dmg" length="3073231" type="application/octet-stream" sparkle:edSignature="XgIB9OfzMh06sgKy1OeDqQJFNFPUye3/SgAhmewFlMPqOLZQygRFMQpMZf4UiV7ez25vfg0s1diAXDG8Pg9FAA=="/>
+    </item>
+  </channel>
+</rss>
