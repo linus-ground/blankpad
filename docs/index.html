@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blankpad — plain text editor for Mac</title>
+<meta name="description" content="Blankpad is a simple plain text editor for macOS.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark;
+          --bg:#fbfbfa; --fg:#1d1d1f; --muted:#6e6e73; --line:#e5e5e7; --accent:#0a5fd0; --accent-fg:#fff; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161617; --fg:#f5f5f7; --muted:#a1a1a6; --line:#2c2c2e; --accent:#5aa2ff; --accent-fg:#0b1a2e; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font: 16px/1.65 -apple-system, BlinkMacSystemFont, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 72px 20px 56px; }
+  img.icon { width: 96px; height: 96px; }
+  h1 { font-size: 34px; margin: 12px 0 4px; letter-spacing: -0.02em; }
+  .lead { color: var(--muted); margin: 0 0 28px; }
+  .btn { display:inline-block; background:var(--accent); color:var(--accent-fg); text-decoration:none;
+         padding: 11px 22px; border-radius: 10px; font-weight: 600; }
+  .req { color: var(--muted); font-size: 14px; margin-top: 12px; }
+  h2 { font-size: 18px; margin: 44px 0 8px; padding-top: 20px; border-top: 1px solid var(--line); }
+  ol, ul { padding-left: 20px; margin: 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  a.btn { color: var(--accent-fg); }
+  code { font-family: ui-monospace, monospace; font-size: .9em; overflow-wrap: anywhere; }
+  footer { color: var(--muted); font-size: 13px; margin-top: 48px; }
+  .shot { display: block; width: min(960px, calc(100vw - 40px)); margin: 36px 0 0 50%; transform: translateX(-50%); }
+  .shot img, figure img { display: block; width: 100%; height: auto; border-radius: 12px;
+         box-shadow: 0 0 0 1px var(--line), 0 12px 40px rgba(0,0,0,.14); }
+  figure { margin: 20px 0 28px; }
+  figcaption { color: var(--muted); font-size: 14px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<main>
+  <img class="icon" src="icon.png" alt="">
+  <h1>Blankpad</h1>
+  <p class="lead">A simple plain text editor for macOS. Open it, type, and come back to it later.</p>
+
+  <a class="btn" href="https://github.com/linus-ground/blankpad/releases/latest">Download the latest version</a>
+  <p class="req">Requires macOS 26 Tahoe or later. Runs on Macs with Apple silicon or an Intel processor.</p>
+
+  <picture class="shot">
+    <source srcset="screenshots/main-dark.png" media="(prefers-color-scheme: dark)">
+    <img src="screenshots/main-light.png" width="1600" height="1040"
+         alt="A Blankpad window with a packing list and weekend plan, line numbers on the left, and the line, column, and encoding in the status bar">
+  </picture>
+
+  <h2>Nothing gets lost</h2>
+  <p>Quit without saving and Blankpad brings back your tabs, your unsaved text, and your place in each document.
+     A dot marks the tabs you have changed since the last save.</p>
+  <figure>
+    <img src="screenshots/tabs.png" width="1600" height="1040" loading="lazy"
+         alt="Three tabs named Groceries, Book List, and Weekend Trip. Weekend Trip has a dot showing unsaved changes.">
+    <figcaption>Unsaved text is stored only on your Mac, unencrypted. You can turn this off in Settings &gt; Files.</figcaption>
+  </figure>
+
+  <h2>Find and replace</h2>
+  <p>Every match is highlighted as you type. Replace them one at a time or all at once.</p>
+  <figure>
+    <img src="screenshots/find.png" width="1600" height="1040" loading="lazy"
+         alt="The find bar searching for Train, with four matches highlighted in the document">
+  </figure>
+
+  <h2>Compare two tabs</h2>
+  <p>Choose <strong>View &gt; Compare With</strong> to see two open tabs side by side. Matching lines stay level,
+     and the words that changed stand out. Unsaved text is compared too.</p>
+  <figure>
+    <img src="screenshots/compare.png" width="1600" height="1040" loading="lazy"
+         alt="Two versions of a weekend plan side by side, with removed lines in red on the left and added lines in green on the right">
+  </figure>
+
+  <h2>Markdown</h2>
+  <p>Markdown files get colored syntax and a preview beside the text. The preview runs no scripts,
+     and it loads images from the web only if you allow it.
+     Copy a table from a spreadsheet, and it can be pasted as a Markdown table.</p>
+  <figure>
+    <img src="screenshots/markdown.png" width="1600" height="1040" loading="lazy"
+         alt="A bread recipe in Markdown on the left and its formatted preview with a table and checklist on the right">
+  </figure>
+
+  <h2>Files stay the way they were</h2>
+  <p>Blankpad opens UTF-8, UTF-16, and EUC-KR text and saves each file in its original encoding and line endings.
+     New files use UTF-8. To convert a file, choose another encoding in the status bar.</p>
+  <figure>
+    <img src="screenshots/encoding.png" width="1600" height="1040" loading="lazy"
+         alt="A Korean text file open in Blankpad, with EUC-KR shown in the status bar">
+    <figcaption>An older Korean file in EUC-KR.</figcaption>
+  </figure>
+
+  <h2>Installation</h2>
+  <ol>
+    <li>Download <code>Blankpad-x.y.z.dmg</code> from the release page and open it.</li>
+    <li>Drag Blankpad into the Applications folder.</li>
+    <li>Launch Blankpad from the Applications folder.</li>
+  </ol>
+
+  <h2>Updates</h2>
+  <p>Blankpad checks for updates once a day. When a new version is available, choose <strong>Install Update</strong> and Blankpad will download, verify, and install it, then relaunch.
+     You can also choose <strong>Check for Updates…</strong> from the Blankpad menu, or turn off automatic checks in <strong>Settings &gt; General</strong>.
+     Settings, open tabs, and unsaved text are preserved across updates.</p>
+
+  <h2>Features</h2>
+  <ul>
+    <li>Tabs, line numbers, zoom, and line wrapping</li>
+    <li>Status bar with line and column, character count, encoding, and line endings</li>
+    <li>Side-by-side comparison of two open tabs</li>
+    <li>Column selection: hold Option and drag</li>
+    <li>Tables from spreadsheets paste as tab-separated text, CSV, or a Markdown table</li>
+    <li>A notice when another app changes the file you have open</li>
+    <li>Light and dark appearance, following your system setting</li>
+    <li>English and Korean</li>
+  </ul>
+
+  <h2>License</h2>
+  <p><a href="https://github.com/linus-ground/blankpad/blob/main/LICENSE.md">PolyForm Perimeter License 1.0.0</a>.
+     You may use and share Blankpad for any purpose, including commercial use, except to provide others with a product that competes with Blankpad.
+     Blankpad includes <a href="https://github.com/linus-ground/blankpad/blob/main/THIRD-PARTY-NOTICES.md">third-party components</a>.</p>
+
+  <footer>Screenshots show made-up sample documents.<br>
+    Update feed: <a href="appcast.xml">appcast.xml</a> · <a href="https://github.com/linus-ground/blankpad/releases">All releases</a></footer>
+</main>
+</body>
+</html>
