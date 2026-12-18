@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 1.1.1</title>
+      <pubDate>Fri, 18 Dec 2026 09:57:53 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>1.1.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>Closing the last tab leaves one empty tab in the same place instead of closing the window. Use Quit to leave Blankpad.</li></ul><p>Fixed</p><ul><li>In a Markdown document, scrolling with the trackpad or mouse wheel could stay in place after pasting a long text, so colors appeared only a little at a time.</li><li>The comparison window now follows a change of document format or of the Syntax coloring setting right away.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v1.1.1/Blankpad-1.1.1.dmg" length="2867427" type="application/octet-stream" sparkle:edSignature="NYMr6ZVG/2q0IKbpwC41CPPyhVytdFloBAFABJS31GznxXOVCy8+az1QLfsmdcOTHAo+zWS4ibNwwItDNyKmAg=="/>
+    </item>
+    <item>
       <title>Blankpad 1.1.0</title>
       <pubDate>Thu, 17 Dec 2026 18:06:17 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
