@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.0.0</title>
+      <pubDate>Mon, 21 Dec 2026 14:28:05 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>Syntax coloring for 24 more formats. The format follows the file extension, and you can change it in the status bar or in Format &gt; Document Format.</li><li>Data and markup: JSON, YAML, XML, HTML, CSS, TOML, INI. In HTML, the contents of `&lt;script&gt;` and `&lt;style&gt;` are colored as JavaScript and CSS.</li><li>Languages: C / C++, C#, Dart, Go, Java, JavaScript, Kotlin, Lua, PHP, Python, Ruby, Rust, Shell, SQL, Swift, TypeScript.</li><li>The comparison window colors each side by its format.</li></ul><p>Notes</p><ul><li>Coloring covers comments, strings, numbers, and keywords. Blankpad does not parse the language, so unusual syntax may be colored incorrectly.</li><li>Lines longer than 20,000 characters are not colored.</li><li>Coloring changes only what you see. Files are saved exactly as before.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.0.0/Blankpad-2.0.0.dmg" length="2876449" type="application/octet-stream" sparkle:edSignature="XrNLF+FHdSml9HLz6C1ReVZLpHpjctKmq3LWw67rbw2S8mv25SXnsE2HNCtrHmQkJZcm79Gmdj8hM2BGQw3ABw=="/>
+    </item>
+    <item>
       <title>Blankpad 1.2.0</title>
       <pubDate>Mon, 21 Dec 2026 13:37:27 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
