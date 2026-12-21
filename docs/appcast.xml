@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 1.2.0</title>
+      <pubDate>Mon, 21 Dec 2026 13:37:27 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>Appearance can be set in Settings: System, Light, or Dark.</li><li>A new setting, &quot;Quit without asking to save when the last window is closed&quot;. The tabs and unsaved text come back when Blankpad reopens. It is off by default.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v1.2.0/Blankpad-1.2.0.dmg" length="2847323" type="application/octet-stream" sparkle:edSignature="O+H+ZPCaJBr7N1ieT8BKbLWiOfslm/tM1srxnQ67UCCyAonWomX1k+zv6MmLrlR1KxzVppADx6gRIX3tvUA9AA=="/>
+    </item>
+    <item>
       <title>Blankpad 1.1.1</title>
       <pubDate>Fri, 18 Dec 2026 09:57:53 GMT</pubDate>
       <sparkle:version>4</sparkle:version>
