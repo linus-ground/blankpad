@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.1.0</title>
+      <pubDate>Mon, 21 Dec 2026 15:20:58 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>A new, unsaved document now picks its format from what you type or paste: JSON, YAML, XML, HTML, Markdown, and common programming languages. The format decides the coloring and the extension offered when you first save.</li><li>Blankpad changes the format only when the text clearly looks like that format, and only once. Choose a format yourself in the status bar and it stays that way.</li><li>To turn this off, open Settings and clear &quot;Detect the format of new documents from their contents&quot;.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.1.0/Blankpad-2.1.0.dmg" length="2934969" type="application/octet-stream" sparkle:edSignature="3lFTPPD37jqtZrqAI1StGDT8u9pL3NJeSCLEyjkb+A3Ya4e7o2Mnb0qUD/pQimd2vTDBtXTLc32sLwNhGhQDAg=="/>
+    </item>
+    <item>
       <title>Blankpad 2.0.0</title>
       <pubDate>Mon, 21 Dec 2026 14:28:05 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
