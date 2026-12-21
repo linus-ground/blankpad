@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Blankpad — plain text editor for Mac</title>
-<meta name="description" content="Blankpad is a simple plain text editor for macOS.">
+<meta name="description" content="Blankpad is a simple plain text editor for macOS, with syntax coloring for Markdown, data files, and code.">
 <link rel="icon" href="icon.png">
 <style>
   :root { color-scheme: light dark;
@@ -87,6 +87,15 @@
          alt="A bread recipe in Markdown on the left and its formatted preview with a table and checklist on the right">
   </figure>
 
+  <h2>Code and data files</h2>
+  <p>Blankpad colors JSON, YAML, XML, HTML, CSS, and 16 programming languages, including Python, JavaScript, and Swift.
+     It picks the format from the file extension, and you can change it in the status bar.
+     Coloring changes only what you see, never the file.</p>
+  <figure>
+    <img src="screenshots/code.png" width="1600" height="1040" loading="lazy"
+         alt="A short Python file in Blankpad with comments, strings, numbers, and keywords in different colors">
+  </figure>
+
   <h2>Files stay the way they were</h2>
   <p>Blankpad opens UTF-8, UTF-16, and EUC-KR text and saves each file in its original encoding and line endings.
      New files use UTF-8. To convert a file, choose another encoding in the status bar.</p>
@@ -112,6 +121,7 @@
   <ul>
     <li>Tabs, line numbers, zoom, and line wrapping</li>
     <li>Status bar with line and column, character count, encoding, and line endings</li>
+    <li>Syntax coloring for Markdown, JSON, YAML, XML, HTML, CSS, TOML, INI, and 16 programming languages</li>
     <li>Side-by-side comparison of two open tabs</li>
     <li>Column selection: hold Option and drag</li>
     <li>Tables from spreadsheets paste as tab-separated text, CSV, or a Markdown table</li>
