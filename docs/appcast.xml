@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.2.2</title>
+      <pubDate>Tue, 22 Dec 2026 16:08:03 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>Improved</p><ul><li>When you drag a window over the title bar or tab bar of another Blankpad window, the bar is highlighted and the window you are dragging turns translucent, so you can see that dropping it there adds it as a tab.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.2.2/Blankpad-2.2.2.dmg" length="3145465" type="application/octet-stream" sparkle:edSignature="rr0UcHL+aRxIQJPk44bg5uoKykFBv1J6GjtKXCrmHfgJcvIHZjeCX7Lx66iFNM/Ot9iof1ALXgyyOEwYzz33Dw=="/>
+    </item>
+    <item>
       <title>Blankpad 2.2.1</title>
       <pubDate>Tue, 22 Dec 2026 15:50:32 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
