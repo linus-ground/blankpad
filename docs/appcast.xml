@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.2.1</title>
+      <pubDate>Tue, 22 Dec 2026 15:50:32 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>The outline uses the same colors as the text: keys, strings, numbers, tags, and headings.</li><li>Drag a window by its title bar and drop it on the title bar or tab bar of another Blankpad window to add it there as a tab. You can also choose Window &gt; Move Tabs to Other Window.</li></ul><p>Improved</p><ul><li>With &quot;Quit without asking to save when the last window is closed&quot; turned on, closing a window while another Blankpad window is open now moves its tabs to that window instead of asking about each one.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.2.1/Blankpad-2.2.1.dmg" length="3136602" type="application/octet-stream" sparkle:edSignature="vQhjvUuXHoQknS9SoIGSE95DFFbwB/7xk4Pnm3Df9YTiuucYDr/PAp64ev4KB3xZAIud1DwFNWMv1aTMdDDXDw=="/>
+    </item>
+    <item>
       <title>Blankpad 2.2.0</title>
       <pubDate>Tue, 22 Dec 2026 15:07:50 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
