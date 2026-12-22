@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.2.0</title>
+      <pubDate>Tue, 22 Dec 2026 15:07:50 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>Outline: choose View &gt; Show Outline (Control-Command-O) to see the structure of a JSON, YAML, XML, HTML, Markdown, TOML, or INI document as a tree beside the text. Expand and collapse nodes, and select one to jump to it. Blankpad remembers whether you left the outline open.</li><li>More colors in code: function names, type names, and constants now have their own colors, and CSS selectors are colored by kind. Numbers are green.</li></ul><p>Improved</p><ul><li>A new document picks its format sooner after you stop typing. If you replace the whole text with something in another format, the format follows.</li></ul><p>Fixed</p><ul><li>Blankpad could stop responding for a long time in a new document that contained thousands of blank lines.</li><li>While typing Korean or other composed text in a colored document, the character being composed was shown in the plain text color.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.2.0/Blankpad-2.2.0.dmg" length="3095469" type="application/octet-stream" sparkle:edSignature="PxvVgQWrKtObH6yN+zrvHEKv7FHyPV0zkzDAplLyOiA0rhGYdDB/SUcst1Od02Zv2aIQay+dcLao5yjdWvEEBw=="/>
+    </item>
+    <item>
       <title>Blankpad 2.1.0</title>
       <pubDate>Mon, 21 Dec 2026 15:20:58 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
