@@ -7,6 +7,15 @@
     <language>en</language>
     <!-- New releases are inserted directly below this line. -->
     <item>
+      <title>Blankpad 2.3.1</title>
+      <pubDate>Wed, 23 Dec 2026 05:14:29 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>A Copy button above the preview copies it with its formatting, so a table pastes as a table in a spreadsheet, a document, or an email.</li></ul><p>Improved</p><ul><li>In the table preview, the scroll bars are always visible, so a wide table can be moved sideways with any mouse.</li><li>New documents are detected as CSV / TSV more often: tables with a space after each comma, two columns, only a header and one row, or a few incomplete rows.</li></ul>]]></description>
+      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v2.3.1/Blankpad-2.3.1.dmg" length="3395693" type="application/octet-stream" sparkle:edSignature="XWjGC8SiNhH67G/fpGwwSkNIsd6h8hgag2UpHUBkRt4uwZSiZ706VIM5s03E1FoJYuIGslTjWcV7ftRZorZoCw=="/>
+    </item>
+    <item>
       <title>Blankpad 2.3.0</title>
       <pubDate>Wed, 23 Dec 2026 03:58:58 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -86,15 +95,6 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><p>New</p><ul><li>A new find bar. Searching starts after you type two characters and pause; press Return to search for a single character. It shows how many matches there are.</li><li>Markdown preview: click a paragraph to move the cursor to that line. When you move the cursor to another line, the preview scrolls to it.</li><li>Markdown preview: links to headings in the same document work, and links to other files in the same folder open them in a tab.</li><li>Comparison window: copy a difference to the left or right document, and double-click a line to edit it in place. Markdown documents are colored.</li><li>File &gt; Rename… renames the file of the current tab.</li><li>Reopen with Encoding and the encoding menu now include Shift JIS, GB 18030, Big5, and Windows-1252.</li><li>An unsaved document is titled after its first line, and that title is the suggested file name when you save.</li><li>Line spacing can be set in Settings (Compact, Normal, Relaxed). The default is now Normal.</li><li>Larger text in the find bar, the status bar and tab titles. The toolbar icons are slightly larger.</li><li>The status bar shows when a file mixes different line endings.</li></ul><p>Fixed</p><ul><li>A tab could disappear after quitting if its file had been deleted while the tab was open and unchanged.</li><li>Unsaved changes could be lost if the original file could not be read when Blankpad reopened.</li><li>A change to only the encoding or line endings was not kept after quitting.</li><li>Choosing a font while zoomed in or out changed the saved font size.</li><li>Blankpad asked about changes from another app when a file was removed and written again, even if you had not edited it.</li><li>Markdown coloring sometimes appeared only after scrolling when text was pasted.</li><li>Images whose path was already percent-encoded did not appear in the preview.</li><li>If the list of open tabs cannot be read, Blankpad uses the previous list and keeps the saved text instead of removing it.</li><li>Blankpad asks before quitting if it could not save your open tabs.</li><li>Closing a tab or moving a window is now remembered without waiting for the next edit.</li><li>Press Esc to close the find bar or to return to a single cursor.</li><li>The status bar menus and the comparison window bars use the same size as the rest of the status bar.</li></ul>]]></description>
       <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v1.1.0/Blankpad-1.1.0.dmg" length="2865931" type="application/octet-stream" sparkle:edSignature="W23LU9XLEw+fgPvjFfj3EoaIdjtjFB86xzSy8KivGBtqI32kogu19WYlAsg1pj6mlLg73EzUuCtTNlVowxECCA=="/>
-    </item>
-    <item>
-      <title>Blankpad 1.0.1</title>
-      <pubDate>Wed, 16 Dec 2026 15:38:03 GMT</pubDate>
-      <sparkle:version>2</sparkle:version>
-      <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
-      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<p>Requires macOS 26 or later. Built for Macs with Apple silicon and Intel-based Macs. The Intel version has been tested with Rosetta 2, not on an Intel-based Mac.</p><ul><li>Choose the app language in Settings &gt; General: the same as macOS, English, or Korean.</li></ul>]]></description>
-      <enclosure url="https://github.com/linus-ground/blankpad/releases/download/v1.0.1/Blankpad-1.0.1.dmg" length="3054383" type="application/octet-stream" sparkle:edSignature="ZgOnf9vVyG56XaUeTWB6xDBVDFfihlbbhjrY3q/ftOdJXa4EA85jZVM+ayy4Oi2aL+Zuzp8+rDZt4TeqiRIsCQ=="/>
     </item>
   </channel>
 </rss>
